@@ -1,0 +1,20 @@
+**BANKING MANAGEMENT SYSTEM***
+
+**Database Name: banking_management**
+
+**Developed by Ritam Ozah**
+
+**Recommended PHP Version 5, 7, 8**
+
+**Admin Login Details**
+
+Username: Admin_01
+Password: 200369
+
+
+**Client Login Details**
+
+Email	: mk@gmail.com
+Password: 200369
+
+
